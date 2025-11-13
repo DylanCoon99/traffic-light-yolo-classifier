@@ -1,0 +1,5 @@
+train: dataset/train/images
+val: dataset/val/images
+
+nc: 9
+names: ['go', 'stop', 'warning', 'stopLeft', 'stopRight', 'goLeft', 'goRight', 'warningLeft', 'warningRight']
